@@ -1,1 +1,1 @@
-new-gen hacker :d
+full time senior engineer, developer, human
