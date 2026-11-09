@@ -1,1 +1,1 @@
-full time senior engineer, developer, human
+hope i'll push my projects here as time permits :))
